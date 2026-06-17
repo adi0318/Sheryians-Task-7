@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <nav>
+        <h1>Task Manager</h1>
+
+        <div class="nav-btns">
+          <button id="themeBtn">Toggle Theme</button>
+          <button id="clearAll">Clear All</button>
+        </div>
+      </nav>
+
+      <form>
+        <input type="text" id="taskTitle" placeholder="Task Title" />
+
+        <select id="category">
+          <option value="Study">Study</option>
+          <option value="Work">Work</option>
+          <option value="Personal">Personal</option>
+          <option value="Others">Others</option>
+        </select>
+
+        <button>Add Task</button>
+      </form>
+
+      <div class="search-box">
+        <input type="text" id="search" placeholder="Search Task" />
+      </div>
+
+      <div class="stats">
+        <h3>Completed: <span id="completed">0</span></h3>
+        <h3>Pending: <span id="pending">0</span></h3>
+      </div>
+
+      <div class="tasks"></div>
+    </main>
+
+    <h2>Event Propagation Demo</h2>
+    <div class="propagation">
+      <div id="grandparent">
+        DadaJi
+
+        <div id="parent">
+          PapaJI
+
+          <br />
+
+          <button id="child">BetaJi</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
